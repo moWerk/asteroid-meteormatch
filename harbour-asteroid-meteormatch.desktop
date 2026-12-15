@@ -7,8 +7,8 @@ Name=Meteor Match
 Comment=Match falling rocks
 
 [X-Sailjail]
-# Sandboxed. The game needs no permissions: it only writes its own
-# config directory, ~/.config/net.mowerk/harbour-asteroid-meteormatch/.
+# Sandboxed. The game needs no permissions: it keeps the board and the
+# scores in dconf (/apps/harbour-asteroid-meteormatch).
 OrganizationName=net.mowerk
 ApplicationName=harbour-asteroid-meteormatch
 Permissions=

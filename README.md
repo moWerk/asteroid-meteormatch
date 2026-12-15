@@ -5,6 +5,7 @@ A color-matching puzzle game for AsteroidOS watches.
 ## SailfishOS
 
 Reviewing the code? Start with [review-and-architecture-hints.md](review-and-architecture-hints.md).
+The SailfishOS versions are in [CHANGELOG.md](CHANGELOG.md).
 
 This branch is the SailfishOS version of the game. It is plain QML, so
 one noarch package runs on Sailfish OS 3.4 and later. It was played on a
@@ -133,6 +134,17 @@ the Jolla Tablet (4.6) and a Jolla 1 (3.4).
 Disclosure: LLMGD-3 · origin O1 (idea from a forum reply and the author's go; LLM-converted; start-checked by log on three devices; self-graded)
 LLMGD: v0.2; assurance=A3; flags=T; origin={O0:.7,O1:.3}; origin_headline=O0; scope=packaging+code; graded-by=claude-opus-5-5; retrieval=author-side
 ```
+
+## Credits
+
+- The game is the AsteroidOS watch app Meteor Match by moWerk
+  (Timo Könnecke); this branch is its SailfishOS port.
+- App developer poetaster, in the SailfishOS forum: the idea to ship pure
+  QML in one noarch package.
+- Xolonium by Severin Meyer and Fyodor by Chris Hughes
+  (fyodor.blueroomcollective.co.uk), both SIL Open Font License 1.1, taken
+  from AsteroidOS's asteroid-fonts (`qml/game/fonts/`).
+- The title art is AI-generated with Grok (xAI), see `qml/game/img/README`.
 
 ## License
 
