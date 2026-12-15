@@ -133,3 +133,12 @@ the Jolla Tablet (4.6) and a Jolla 1 (3.4).
 Disclosure: LLMGD-3 · origin O1 (idea from a forum reply and the author's go; LLM-converted; start-checked by log on three devices; self-graded)
 LLMGD: v0.2; assurance=A3; flags=T; origin={O0:.7,O1:.3}; origin_headline=O0; scope=packaging+code; graded-by=claude-opus-5-5; retrieval=author-side
 ```
+
+## License
+
+Copyright (C) 2026 Timo Könnecke <github.com/moWerk>
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version. The full text is in [LICENSE](LICENSE).
